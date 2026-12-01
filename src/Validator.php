@@ -25,7 +25,7 @@ class Validator extends validators\Validator implements JsonSchema
     protected function validateValue($value)
     {
         try {
-            $parser = new Inn\Parser((string)$value);
+            $parser = new Inn\Parser((string) $value);
         } catch (\InvalidArgumentException $e) {
             return [$this->message, []];
         }
