@@ -30,11 +30,11 @@ class ValidatorTest extends TestCase
     {
         $this->assertEquals(
             is_null($expected),
-            $validator->validate($value, $error)
+            $validator->validate($value, $error),
         );
         $this->assertEquals(
             $expected,
-            $error
+            $error,
         );
     }
 
