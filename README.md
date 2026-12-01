@@ -2,8 +2,9 @@
 
 [![Latest Stable Version](https://poser.pugx.org/horat1us/yii2-inn-validator/version)](https://packagist.org/packages/horat1us/yii2-inn-validator)
 [![Total Downloads](https://poser.pugx.org/horat1us/yii2-inn-validator/downloads)](https://packagist.org/packages/horat1us/yii2-inn-validator)
-[![Build Status](https://travis-ci.org/Horat1us/yii2-inn-validator.svg?branch=master)](https://travis-ci.org/Horat1us/yii2-inn-validator)
-[![codecov](https://codecov.io/gh/horat1us/yii2-inn-validator/branch/master/graph/badge.svg)](https://codecov.io/gh/horat1us/yii2-inn-validator)
+[![Test & Lint](https://github.com/horat1us-oss/yii2-inn-validator/actions/workflows/php.yml/badge.svg?branch=master)](https://github.com/horat1us-oss/yii2-inn-validator/actions/workflows/php.yml)
+[![codecov](https://codecov.io/gh/horat1us-oss/yii2-inn-validator/branch/master/graph/badge.svg)](https://codecov.io/gh/horat1us-oss/yii2-inn-validator)
+[![License](https://poser.pugx.org/horat1us/yii2-inn-validator/license)](https://packagist.org/packages/horat1us/yii2-inn-validator)
 
 ## Installation
 ```bash
