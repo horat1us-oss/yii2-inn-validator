@@ -6,3 +6,4 @@
 /composer.lock export-ignore
 /.github export-ignore
 /.php-cs-fixer.dist.php export-ignore
+/codecov.yml export-ignore
