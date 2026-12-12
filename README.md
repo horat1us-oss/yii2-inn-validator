@@ -12,7 +12,7 @@ composer require horat1us/yii2-inn-validator
 ```
 
 ## InnValidator
-Uses [horat1us/inn-parser](https://github.com/horat1us/inn-parser)
+Uses [horat1us/inn-parser](https://github.com/horat1us-oss/inn-parser)
 
 ```php
 <?php
